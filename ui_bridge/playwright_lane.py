@@ -6,7 +6,7 @@ import importlib.util
 import json
 import threading
 import time
-from typing import Any, Callable, Optional, Tuple, TypeVar
+from typing import Any, Callable, Dict, Optional, Tuple, TypeVar
 import urllib.parse
 import urllib.request
 
